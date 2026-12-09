@@ -1,0 +1,6 @@
+should:
+  - "Review my paper trades this week against the backtest"
+  - "Why is live slippage eating the edge? Check my journal"
+should_not:
+  - "Set up paper trading for this strategy"  # -> paper-trading-runbook
+  - "Write the backtest code"  # -> honest-backtest

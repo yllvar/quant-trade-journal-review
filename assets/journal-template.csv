@@ -1,0 +1,2 @@
+date,ticker,signal,order_intent,fill_price,backtest_assumed_price,slippage_bps,size,client_id,rule_break,note
+2026-01-05,SPY,long,buy 10 @ open,512.30,512.10,3.9,10,abc123,no,filled at open
